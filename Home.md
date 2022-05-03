@@ -17,3 +17,13 @@ Adds 3 items to the game:
 * shearing pumpkins
 * shearing snow golems
 * [1.15] shearing beehives or bee nests at honey level 5
+
+## Configuration
+
+Since mod version 1.6.0.0 there is a server confi file, where you can configure preferences of the wooden shears. It lies in serverconfig directory of each savegame.
+
+### durability
+
+Defines the maximum durability of Wooden Shears.
+* 179 - 179 shearing interactions (**default**)
+* 0 - deactivates the durability
