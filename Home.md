@@ -28,10 +28,10 @@ The Fabric / Quilt version needs the following mods:
 
 ## Configuration
 
-Since mod version 1.6.0.0 there is a server confi file, where you can configure preferences of the wooden shears. It lies in serverconfig directory of each savegame.
+Since mod version 1.6.0.0 there is a server config file, where you can configure preferences of the wooden shears. It lies in serverconfig directory of each savegame.
 
 ### durability
 
-Defines the maximum durability of Wooden Shears.
+Defines the maximum durability of Ceramic Shears.
 * 179 - 179 shearing interactions (**default**)
 * 0 - deactivates the durability
